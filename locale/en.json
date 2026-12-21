@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session handoff",
+    "description": "Carry a concise, structured continuation into a brand-new session while keeping the old log, subagent state and Agent Teams progress recoverable. Includes bounded previous-session lookup and a /handoff command.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

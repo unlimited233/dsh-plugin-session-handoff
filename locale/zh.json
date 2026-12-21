@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话无损交接",
+    "description": "把当前任务精炼交接给一个全新会话，保留旧会话日志与子代理/团队进度，并支持有界回溯旧历史与 /handoff 快捷触发。",
+    "detail": "docs/DETAIL.md"
+  }
+}

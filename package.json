@@ -1,0 +1,65 @@
+{
+  "name": "dsh-plugin-session-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lossless, structured session handoff for DeepSeek Harness: start a clean continuation session while keeping the old log and agent/team progress recoverable.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "session-handoff",
+    "agent-handoff"
+  ],
+  "homepage": "https://github.com/unlimited233/dsh-plugin-session-handoff#readme",
+  "bugs": {
+    "url": "https://github.com/unlimited233/dsh-plugin-session-handoff/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unlimited233/dsh-plugin-session-handoff.git"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.3.0-rc.4",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.4",
+    "@deepseek-ai/schemastery": ">=3.18.0 <4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import ./test/register-host-hooks.mjs --test test/core.test.mjs test/flow.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}

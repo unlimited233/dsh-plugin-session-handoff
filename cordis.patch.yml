@@ -1,0 +1,8 @@
+- insert:
+    - id: session-handoff
+      name: dsh-plugin-session-handoff
+      config:
+        handoffDir: .dsh/handoffs
+        maxDepth: 10
+        maxReadChars: 6000
+        maxReadLines: 80
