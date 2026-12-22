@@ -225,4 +225,6 @@ cordis.patch.yml  Bundle row and default config
 
 ## License
 
-[MIT](LICENSE). This is an unofficial community project; DeepSeek Harness and its marks belong to their respective owners.
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): an MIT-style license that excludes Anthropic, PBC and its affiliates from the grant and reserves rights against them (including training, evaluation, and other uses). MITNC is a custom **source-available** license, not an OSI-approved open-source license; its SPDX custom reference is `LicenseRef-MITNC-1.0`. The canonical license template is [the-shop/mitnc](https://github.com/the-shop/mitnc). See [LICENSE](LICENSE) for the binding terms.
+
+Versions up to and including **v1.0.0** were published under the MIT License; **v1.0.1 and later** are licensed under MITNC-1.0. This is an unofficial community project; DeepSeek Harness and its marks belong to their respective owners.

@@ -225,4 +225,6 @@ cordis.patch.yml  Bundle 行与默认配置
 
 ## 许可证
 
-[MIT](LICENSE)。非官方社区项目；DeepSeek Harness 及相关标识归其权利人所有。
+采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)：在 MIT 风格授权的基础上，排除 Anthropic, PBC 及其关联方，并保留针对其使用（包括训练、评估等）的权利。MITNC 是自定义的**源码可用（source-available）**许可，不是 OSI 认可的开源许可证；其 SPDX 自定义引用为 `LicenseRef-MITNC-1.0`。协议模板来源：[the-shop/mitnc](https://github.com/the-shop/mitnc)；完整约束以 [LICENSE](LICENSE) 为准。
+
+**v1.0.0 及此前版本**曾以 MIT License 发布；自 **v1.0.1** 起采用 MITNC-1.0。本插件为非官方社区项目；DeepSeek Harness 及相关标识归其权利人所有。

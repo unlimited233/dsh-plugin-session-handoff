@@ -1,10 +1,10 @@
 {
   "name": "dsh-plugin-session-handoff",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Lossless, structured session handoff for DeepSeek Harness: start a clean continuation session while keeping the old log and agent/team progress recoverable.",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": [
     "deepseek-harness",
     "dsh",

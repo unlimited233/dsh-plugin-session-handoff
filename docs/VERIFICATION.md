@@ -1,6 +1,6 @@
 # Verification
 
-This document records what was tested for **dsh-plugin-session-handoff 1.0.0** on **DSH 0.3.0-rc.4**, and where the evidence stops. It is written for a public audience: host/session identifiers and machine-specific paths are intentionally omitted.
+This document records what was tested for **dsh-plugin-session-handoff 1.0.x** on **DSH 0.3.0-rc.4**, and where the evidence stops. It is written for a public audience: host/session identifiers and machine-specific paths are intentionally omitted. (Version 1.0.1 is a license-only update of the verified 1.0.0 code.)
 
 ## Automated checks
 
